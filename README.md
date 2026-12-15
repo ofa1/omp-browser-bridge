@@ -66,7 +66,7 @@ Follow these steps to connect `omp` to your Firefox browser:
    This copies the native host files into `~/.omp/firefox/host/`, selects an available Node.js runtime (>= 18) or the embedded `omp` runtime, and writes the native messaging manifest for Firefox.
 
 3. **Install the Firefox Add-on**:
-   Install the **OMP Browser Bridge** extension from [addons.mozilla.org (AMO)](https://addons.mozilla.org/firefox/addon/omp-browser-bridge/) *(listing pending public publication; alternatively load `firefox/` as a temporary add-on in `about:debugging` during development)*.
+   Install the **OMP Browser Bridge** extension from [addons.mozilla.org (AMO)](https://addons.mozilla.org/firefox/addon/omp-browser-bridge/). For development, you can instead load `firefox/` as a temporary add-on in `about:debugging`.
 
 4. **Enable browser control**:
    Inside `omp`, turn on browser control:
